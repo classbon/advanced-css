@@ -6,7 +6,7 @@
         font-style: normal;
         font-display: swap;
         src: url('/public/fonts/yekanbakh/YekanBakhFaNum-VF.woff2') format('woff2');
-/* 
+        /* 
         size-adjust: 80%;
         ascent-override: 88%;
         descent-override: 22%;
@@ -31,6 +31,23 @@
         font-size: var(--font-size-base);
         font-family: var(--font-yekanbakh);
         font-weight: var(--clb-font-regular);
+        color: var(--clb-body-color);
 
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        color: var(--clb-heading-color);
+        font-weight: var(--clb-font-bold);
+        margin-block-end: 1em;
+        margin-block-start: 0;
+    }
+
+    p {
+        line-height: 1.8;
     }
 }
