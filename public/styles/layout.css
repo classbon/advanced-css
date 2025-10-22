@@ -9,7 +9,7 @@
     :where(.container) {
         max-inline-size: var(--container-md);
         margin-inline: auto;
-        padding-inline: clamp(var(--container-gutter-min), 4vw , var(--container-gutter-max));
+        padding-inline: clamp(var(--container-gutter-min), 4vw, var(--container-gutter-max));
 
         inline-size: 100%;
 
@@ -31,5 +31,53 @@
         max-inline-size: var(--container-lg);
     }
 
-    
+
+    header {
+        display: flex;
+        align-items: center;
+        line-height: 0;
+
+        @media (min-width:768px) {
+            justify-content: space-between;
+        }
+
+        .header__nav-toggle {
+            @media (min-width: 1024px) {
+                display: none;
+            }
+        }
+
+        .header__lang {
+            display: none;
+
+            @media (min-width: 1024px) {
+                display: unset;
+            }
+        }
+
+
+
+        .header__actions {
+            margin-inline-start: auto;
+            display: flex;
+            align-items: center;
+            gap: 1.5em;
+            font-size: 1.25rem;
+
+            @media (min-width: 768px) {
+                margin-inline-start: unset;
+            }
+
+            .clb-user {
+                display: none;
+
+                @media (min-width: 768px) {
+                    display: unset;
+                }
+            }
+        }
+
+    }
+
+
 }

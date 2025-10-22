@@ -10,9 +10,27 @@
 </head>
 
 <body>
-  <header class="header" style="display: flex;">
-    <div class="container">
+  <header class="header container text-secondary-600">
+
+    <div class="flex items-center gap-1">
+        <i class="header__nav-toggle clb-menu text-xxl"></i>
+      <img class="header__lang" src="/public/images/en-us.png" width="20px"/>
     </div>
+    
+
+    <!-- Navbar brand (Logo) -->
+   <a class="header__logo" href="https://classbon.com">
+      <img src="/public/images/logo.png" width="140" />
+    </a>
+
+    <!-- Button group -->
+    <div class="header__actions">
+      <i class="clb-sun"></i>
+      <i class="clb-search"></i>
+      <i class="clb-user"></i>
+      <i class="clb-shopping-bag"></i>
+    </div>
+
   </header>
   <main class="container">
       <h1 class="text-xxl font-bold">تایتل</h1>
