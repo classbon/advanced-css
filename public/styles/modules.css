@@ -14,12 +14,28 @@
         --dropdown-item-padding: 0.625em 0.75em;
         --dropdown-item-radius: 0.5em;
 
-        
+        >button {
+            all: unset;
+            display: flex;
+            align-items: center;
+            gap: 0.3em;
+
+            &::after {
+                content: '';
+                display: inline-block;
+                height: 1em;
+                width: 1em;
+                background-color: currentColor;
+                mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' xml:space='preserve' viewBox='0 0 24 24'%3E%3Cpath d='M5.4 8.8c.3-.3.9-.3 1.2 0l5.4 5.4 5.4-5.4c.3-.3.9-.3 1.2 0s.3.9 0 1.2l-6 6c-.3.3-.9.3-1.2 0l-6-6c-.4-.3-.4-.8 0-1.2' style='fill-rule:evenodd;clip-rule:evenodd'/%3E%3C/svg%3E");
+
+            }
+        }
+
 
 
 
         >ul {
-            position: absolute;
+            /* position: absolute; */
             min-inline-size: var(--dropdown-min-width);
             background-color: var(--dropdown-bg);
             border: var(--dropdown-border);
@@ -29,7 +45,6 @@
             font-size: var(--dropdown-font);
             line-height: 1.5;
             padding: var(--dropdown-padding);
-
 
 
             .dropdown__item {
@@ -57,6 +72,10 @@
                     margin-inline-start: auto;
                 }
 
+            }
+            
+            &[popover] {
+                margin: 0;
             }
         }
     }
