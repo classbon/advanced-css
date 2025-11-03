@@ -48,8 +48,7 @@
             padding: var(--dropdown-padding);
 
             position-anchor: --dropdown-el;
-            position-area: block-end inline-start;
-            position-try-fallbacks: flip-inline;
+            position-area: block-end inline-end;
 
             .dropdown__item {
                 all: unset;
