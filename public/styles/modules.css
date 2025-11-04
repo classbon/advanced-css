@@ -19,7 +19,7 @@
             display: flex;
             align-items: center;
             gap: 0.3em;
-            anchor-name: --dropdown-el;
+            /* anchor-name: --dropdown-el; */
 
             &::after {
                 content: '';
@@ -47,8 +47,9 @@
             line-height: 1.5;
             padding: var(--dropdown-padding);
 
-            position-anchor: --dropdown-el;
-            position-area: block-end inline-end;
+            /* position-anchor: --dropdown-el; */
+            position-area: block-end inline-start;
+            position-try-fallbacks: flip-inline;
 
             .dropdown__item {
                 all: unset;

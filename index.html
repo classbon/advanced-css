@@ -15,10 +15,10 @@
     <div class="flex items-center gap-1">
       <i class="header__nav-toggle clb-menu text-xxl"></i>
       <div class="dropdown header__lang">
-        <button  type="button" popovertarget="langDropdown">
+        <button  type="button" popovertarget="langDropdown" id="langBtn">
           <img src="/public/images/en-us.png" width="20px" />
         </button>
-        <ul id="langDropdown" popover>
+        <ul id="langDropdown" anchor="langBtn" popover>
           <li>
             <button type="button" class="dropdown__item">
               <img class="header__lang" src="/public/images/en-uk.png" width="20px" />
@@ -67,7 +67,35 @@
 
     <!-- Button group -->
     <div class="header__actions">
-      <i class="clb-sun"></i>
+          <div class="dropdown">
+        <button type="button" id="themeBtn" popovertarget="themeDropdown">
+          <i class="clb-sun"></i>
+        </button>
+        <ul id="themeDropdown" anchor="themeBtn" popover>
+          <li>
+            <button type="button" class="dropdown__item">
+              <i class="clb-sun"></i>
+              <span>روشن</span>
+              <i class="dropdown__item-active-indicator clb-check"></i>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="dropdown__item active">
+              <i class="clb-moon"></i>
+              <span>تاریک</span>
+              <i class="dropdown__item-active-indicator clb-check"></i>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="dropdown__item ">
+              <i class="clb-auto"></i>
+              <span>اتوماتیک</span>
+              <i class="dropdown__item-active-indicator clb-check"></i>
+            </button>
+          </li>
+        </ul>
+
+      </div>
       <i class="clb-search"></i>
       <i class="clb-user"></i>
       <i class="clb-shopping-bag"></i>
