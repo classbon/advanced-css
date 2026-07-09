@@ -47,6 +47,9 @@
             line-height: 1.5;
             padding: var(--dropdown-padding);
 
+            transition-behavior: allow-discrete;
+            transition: opacity 0.2s ease, transform 0.2s ease-in-out;
+
             /* position-anchor: --dropdown-el; */
             position-area: block-end inline-start;
             position-try-fallbacks: flip-inline;
@@ -77,9 +80,18 @@
                 }
 
             }
-            
+
             &[popover] {
                 margin: 0;
+
+                &:popover-open {
+                    opacity: 1;
+
+                    @starting-style {
+                        opacity: 0;
+                        transform: translateY(0.5em);
+                    }
+                }
             }
         }
     }
